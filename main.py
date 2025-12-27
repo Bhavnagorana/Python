@@ -1,2 +1,1 @@
-Age = 35 + 80
-print("age")
+print("74+84")
