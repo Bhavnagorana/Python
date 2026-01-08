@@ -1,1 +1,1 @@
-print("74+84")
+print(int(input("enter side:"))**2)
